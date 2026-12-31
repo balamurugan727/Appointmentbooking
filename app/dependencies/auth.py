@@ -4,6 +4,7 @@ from bson import ObjectId
 from app.utils.security import decode_token
 from app.database import db
 
+
 bearer = HTTPBearer(auto_error=True)
 
 def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(bearer)):
